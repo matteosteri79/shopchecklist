@@ -17,7 +17,7 @@
     <string name="add_category">Aggiungi categoria</string>
     <string name="rename_checklist">Rinomina checklist</string>
     <string name="reset_checklist">Reset checklist</string>
-    <string name="selected_items_count">%1$d / %2$d oggetti selezionati</string>
+    <string name="selected_items_count">%1$d / %2$d articoli selezionati</string>
     <string name="completed">Completato</string>
     <string name="new_category">Nuova categoria</string>
     <string name="name">Nome</string>
@@ -32,7 +32,7 @@
     <string name="info">Info</string>
     <string name="info_app">Info App</string>
     <string name="version_label">Versione: %1$s</string>
-    <string name="app_description">WebApp sviluppata per preparare il tuo prossima viaggio e non dimenticarti nulla.\nBuon viaggio e divertiti!</string>
+    <string name="app_description">L\'app che ti aiuta a organizzare la spesa e a non dimenticare nulla.\nBuona spesa!</string>
     <string name="contact_support">Contattaci per supporto o feedback:</string>
     <string name="write_us">Scrivici</string>
     <string name="language">Lingua</string>

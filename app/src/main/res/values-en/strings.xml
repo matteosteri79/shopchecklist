@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Trip Checklist</string>
+    <string name="app_name">Shop Checklist</string>
 
     <string name="app_tagline">don’t forget anything</string>
     <string name="create_checklist">Create new checklist</string>
@@ -10,7 +10,7 @@
     <string name="cancel">Cancel</string>
     <string name="close">Close</string>
     <string name="choose_checklist">Choose a checklist</string>
-    <string name="welcome_message">Welcome to Trip Checklist</string>
+    <string name="welcome_message">Welcome to Shop Checklist</string>
     <string name="empty_home_message">Create your first checklist from the button below</string>
     <string name="your_checklists">Your checklists</string>
     <string name="delete">Delete</string>
@@ -32,7 +32,7 @@
     <string name="info">Info</string>
     <string name="info_app">App info</string>
     <string name="version_label">Version: %1$s</string>
-    <string name="app_description">Web app developed to help you prepare for your next race and avoid forgetting anything.\nGood luck and have a great race!</string>
+    <string name="app_description">The app that helps you organize your shopping and avoid forgetting anything.\nHappy shopping!</string>
     <string name="contact_support">Contact us for support or feedback:</string>
     <string name="write_us">Write us</string>
     <string name="language">Language</string>
@@ -40,9 +40,9 @@
     <string name="system_language">Device language</string>
     <string name="italian">Italian</string>
     <string name="english">English</string>
-    <string name="french">Francese</string>
-    <string name="spanish">Spagnolo</string>
-    <string name="german">Tedesco</string>
+    <string name="french">French</string>
+    <string name="spanish">Spanish</string>
+    <string name="german">German</string>
     <string name="theme">Theme</string>
     <string name="choose_theme">Choose theme</string>
 </resources>
