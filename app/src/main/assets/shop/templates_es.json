@@ -1,0 +1,115 @@
+[
+  {
+    "id": "weekly_shopping",
+    "name": "Compra semanal",
+    "icon": "shopping_cart",
+    "visible": true,
+    "categories": [
+      {
+        "name": "Frutas y verduras",
+        "icon": "nutrition",
+        "items": [
+          { "name": "Fruta" },
+          { "name": "Verduras" },
+          { "name": "Ensalada" }
+        ]
+      },
+      {
+        "name": "Carne, pescado y huevos",
+        "icon": "restaurant",
+        "items": [
+          { "name": "Carne" },
+          { "name": "Pescado" },
+          { "name": "Huevos" }
+        ]
+      },
+      {
+        "name": "Lácteos",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Leche" },
+          { "name": "Yogur" },
+          { "name": "Queso" },
+          { "name": "Mantequilla" }
+        ]
+      },
+      {
+        "name": "Pan y productos de panadería",
+        "icon": "bakery_dining",
+        "items": [
+          { "name": "Pan" },
+          { "name": "Panecillos" },
+          { "name": "Biscotes" }
+        ]
+      },
+      {
+        "name": "Despensa",
+        "icon": "kitchen",
+        "items": [
+          { "name": "Pasta" },
+          { "name": "Arroz" },
+          { "name": "Harina" },
+          { "name": "Azúcar" },
+          { "name": "Sal" },
+          { "name": "Aceite" },
+          { "name": "Vinagre" },
+          { "name": "Tomate triturado" }
+        ]
+      },
+      {
+        "name": "Desayuno",
+        "icon": "free_breakfast",
+        "items": [
+          { "name": "Café" },
+          { "name": "Té" },
+          { "name": "Galletas" },
+          { "name": "Cereales" },
+          { "name": "Mermelada" }
+        ]
+      },
+      {
+        "name": "Bebidas",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Agua" },
+          { "name": "Zumos de fruta" },
+          { "name": "Refrescos" },
+          { "name": "Cerveza" }
+        ]
+      },
+      {
+        "name": "Congelados",
+        "icon": "ac_unit",
+        "items": [
+          { "name": "Verduras congeladas" },
+          { "name": "Pizza congelada" },
+          { "name": "Helado" }
+        ]
+      },
+      {
+        "name": "Casa y limpieza",
+        "icon": "cleaning_services",
+        "items": [
+          { "name": "Lavavajillas" },
+          { "name": "Detergente para la ropa" },
+          { "name": "Limpiador de suelos" },
+          { "name": "Esponjas" },
+          { "name": "Bolsas de basura" },
+          { "name": "Papel de cocina" },
+          { "name": "Papel higiénico" }
+        ]
+      },
+      {
+        "name": "Higiene personal",
+        "icon": "soap",
+        "items": [
+          { "name": "Champú" },
+          { "name": "Gel de ducha" },
+          { "name": "Pasta de dientes" },
+          { "name": "Desodorante" },
+          { "name": "Jabón" }
+        ]
+      }
+    ]
+  }
+]

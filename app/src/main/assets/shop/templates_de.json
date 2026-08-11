@@ -1,0 +1,115 @@
+[
+  {
+    "id": "weekly_shopping",
+    "name": "Wocheneinkauf",
+    "icon": "shopping_cart",
+    "visible": true,
+    "categories": [
+      {
+        "name": "Obst und Gemüse",
+        "icon": "nutrition",
+        "items": [
+          { "name": "Obst" },
+          { "name": "Gemüse" },
+          { "name": "Salat" }
+        ]
+      },
+      {
+        "name": "Fleisch, Fisch und Eier",
+        "icon": "restaurant",
+        "items": [
+          { "name": "Fleisch" },
+          { "name": "Fisch" },
+          { "name": "Eier" }
+        ]
+      },
+      {
+        "name": "Milchprodukte",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Milch" },
+          { "name": "Joghurt" },
+          { "name": "Käse" },
+          { "name": "Butter" }
+        ]
+      },
+      {
+        "name": "Brot und Backwaren",
+        "icon": "bakery_dining",
+        "items": [
+          { "name": "Brot" },
+          { "name": "Brötchen" },
+          { "name": "Zwieback" }
+        ]
+      },
+      {
+        "name": "Vorräte",
+        "icon": "kitchen",
+        "items": [
+          { "name": "Nudeln" },
+          { "name": "Reis" },
+          { "name": "Mehl" },
+          { "name": "Zucker" },
+          { "name": "Salz" },
+          { "name": "Öl" },
+          { "name": "Essig" },
+          { "name": "Tomatenpassata" }
+        ]
+      },
+      {
+        "name": "Frühstück",
+        "icon": "free_breakfast",
+        "items": [
+          { "name": "Kaffee" },
+          { "name": "Tee" },
+          { "name": "Kekse" },
+          { "name": "Müsli" },
+          { "name": "Marmelade" }
+        ]
+      },
+      {
+        "name": "Getränke",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Wasser" },
+          { "name": "Fruchtsäfte" },
+          { "name": "Erfrischungsgetränke" },
+          { "name": "Bier" }
+        ]
+      },
+      {
+        "name": "Tiefkühlprodukte",
+        "icon": "ac_unit",
+        "items": [
+          { "name": "Tiefkühlgemüse" },
+          { "name": "Tiefkühlpizza" },
+          { "name": "Eis" }
+        ]
+      },
+      {
+        "name": "Haushalt und Reinigung",
+        "icon": "cleaning_services",
+        "items": [
+          { "name": "Spülmittel" },
+          { "name": "Waschmittel" },
+          { "name": "Bodenreiniger" },
+          { "name": "Schwämme" },
+          { "name": "Müllbeutel" },
+          { "name": "Küchenpapier" },
+          { "name": "Toilettenpapier" }
+        ]
+      },
+      {
+        "name": "Körperpflege",
+        "icon": "soap",
+        "items": [
+          { "name": "Shampoo" },
+          { "name": "Duschgel" },
+          { "name": "Zahnpasta" },
+          { "name": "Deodorant" },
+          { "name": "Seife" }
+        ]
+      }
+    ]
+  }
+]

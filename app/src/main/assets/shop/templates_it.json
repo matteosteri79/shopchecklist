@@ -1,0 +1,115 @@
+[
+  {
+    "id": "weekly_shopping",
+    "name": "Spesa settimanale",
+    "icon": "shopping_cart",
+    "visible": true,
+    "categories": [
+      {
+        "name": "Frutta e verdura",
+        "icon": "nutrition",
+        "items": [
+          { "name": "Frutta" },
+          { "name": "Verdura" },
+          { "name": "Insalata" }
+        ]
+      },
+      {
+        "name": "Carne, pesce e uova",
+        "icon": "restaurant",
+        "items": [
+          { "name": "Carne" },
+          { "name": "Pesce" },
+          { "name": "Uova" }
+        ]
+      },
+      {
+        "name": "Latticini",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Latte" },
+          { "name": "Yogurt" },
+          { "name": "Formaggio" },
+          { "name": "Burro" }
+        ]
+      },
+      {
+        "name": "Pane e prodotti da forno",
+        "icon": "bakery_dining",
+        "items": [
+          { "name": "Pane" },
+          { "name": "Panini" },
+          { "name": "Fette biscottate" }
+        ]
+      },
+      {
+        "name": "Dispensa",
+        "icon": "kitchen",
+        "items": [
+          { "name": "Pasta" },
+          { "name": "Riso" },
+          { "name": "Farina" },
+          { "name": "Zucchero" },
+          { "name": "Sale" },
+          { "name": "Olio" },
+          { "name": "Aceto" },
+          { "name": "Passata di pomodoro" }
+        ]
+      },
+      {
+        "name": "Colazione",
+        "icon": "free_breakfast",
+        "items": [
+          { "name": "Caffè" },
+          { "name": "Tè" },
+          { "name": "Biscotti" },
+          { "name": "Cereali" },
+          { "name": "Marmellata" }
+        ]
+      },
+      {
+        "name": "Bevande",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Acqua" },
+          { "name": "Succhi di frutta" },
+          { "name": "Bibite" },
+          { "name": "Birra" }
+        ]
+      },
+      {
+        "name": "Surgelati",
+        "icon": "ac_unit",
+        "items": [
+          { "name": "Verdure surgelate" },
+          { "name": "Pizza surgelata" },
+          { "name": "Gelato" }
+        ]
+      },
+      {
+        "name": "Casa e pulizia",
+        "icon": "cleaning_services",
+        "items": [
+          { "name": "Detersivo piatti" },
+          { "name": "Detersivo lavatrice" },
+          { "name": "Detersivo pavimenti" },
+          { "name": "Spugne" },
+          { "name": "Sacchetti per la spazzatura" },
+          { "name": "Carta da cucina" },
+          { "name": "Carta igienica" }
+        ]
+      },
+      {
+        "name": "Igiene personale",
+        "icon": "soap",
+        "items": [
+          { "name": "Shampoo" },
+          { "name": "Bagnoschiuma" },
+          { "name": "Dentifricio" },
+          { "name": "Deodorante" },
+          { "name": "Sapone" }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "weekly_shopping",
+    "name": "Weekly Shopping",
+    "icon": "shopping_cart",
+    "visible": true,
+    "categories": [
+      {
+        "name": "Fruit and Vegetables",
+        "icon": "nutrition",
+        "items": [
+          { "name": "Fruit" },
+          { "name": "Vegetables" },
+          { "name": "Salad" }
+        ]
+      },
+      {
+        "name": "Meat, Fish and Eggs",
+        "icon": "restaurant",
+        "items": [
+          { "name": "Meat" },
+          { "name": "Fish" },
+          { "name": "Eggs" }
+        ]
+      },
+      {
+        "name": "Dairy",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Milk" },
+          { "name": "Yogurt" },
+          { "name": "Cheese" },
+          { "name": "Butter" }
+        ]
+      },
+      {
+        "name": "Bread and Bakery",
+        "icon": "bakery_dining",
+        "items": [
+          { "name": "Bread" },
+          { "name": "Bread rolls" },
+          { "name": "Rusks" }
+        ]
+      },
+      {
+        "name": "Pantry",
+        "icon": "kitchen",
+        "items": [
+          { "name": "Pasta" },
+          { "name": "Rice" },
+          { "name": "Flour" },
+          { "name": "Sugar" },
+          { "name": "Salt" },
+          { "name": "Oil" },
+          { "name": "Vinegar" },
+          { "name": "Tomato passata" }
+        ]
+      },
+      {
+        "name": "Breakfast",
+        "icon": "free_breakfast",
+        "items": [
+          { "name": "Coffee" },
+          { "name": "Tea" },
+          { "name": "Biscuits" },
+          { "name": "Cereal" },
+          { "name": "Jam" }
+        ]
+      },
+      {
+        "name": "Drinks",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Water" },
+          { "name": "Fruit juice" },
+          { "name": "Soft drinks" },
+          { "name": "Beer" }
+        ]
+      },
+      {
+        "name": "Frozen Food",
+        "icon": "ac_unit",
+        "items": [
+          { "name": "Frozen vegetables" },
+          { "name": "Frozen pizza" },
+          { "name": "Ice cream" }
+        ]
+      },
+      {
+        "name": "Household and Cleaning",
+        "icon": "cleaning_services",
+        "items": [
+          { "name": "Dishwashing detergent" },
+          { "name": "Laundry detergent" },
+          { "name": "Floor cleaner" },
+          { "name": "Sponges" },
+          { "name": "Garbage bags" },
+          { "name": "Paper towels" },
+          { "name": "Toilet paper" }
+        ]
+      },
+      {
+        "name": "Personal Care",
+        "icon": "soap",
+        "items": [
+          { "name": "Shampoo" },
+          { "name": "Shower gel" },
+          { "name": "Toothpaste" },
+          { "name": "Deodorant" },
+          { "name": "Soap" }
+        ]
+      }
+    ]
+  }
+]

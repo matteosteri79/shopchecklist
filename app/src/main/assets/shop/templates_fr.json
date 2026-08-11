@@ -1,0 +1,115 @@
+[
+  {
+    "id": "weekly_shopping",
+    "name": "Courses de la semaine",
+    "icon": "shopping_cart",
+    "visible": true,
+    "categories": [
+      {
+        "name": "Fruits et légumes",
+        "icon": "nutrition",
+        "items": [
+          { "name": "Fruits" },
+          { "name": "Légumes" },
+          { "name": "Salade" }
+        ]
+      },
+      {
+        "name": "Viande, poisson et œufs",
+        "icon": "restaurant",
+        "items": [
+          { "name": "Viande" },
+          { "name": "Poisson" },
+          { "name": "Œufs" }
+        ]
+      },
+      {
+        "name": "Produits laitiers",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Lait" },
+          { "name": "Yaourt" },
+          { "name": "Fromage" },
+          { "name": "Beurre" }
+        ]
+      },
+      {
+        "name": "Pain et boulangerie",
+        "icon": "bakery_dining",
+        "items": [
+          { "name": "Pain" },
+          { "name": "Petits pains" },
+          { "name": "Biscottes" }
+        ]
+      },
+      {
+        "name": "Épicerie",
+        "icon": "kitchen",
+        "items": [
+          { "name": "Pâtes" },
+          { "name": "Riz" },
+          { "name": "Farine" },
+          { "name": "Sucre" },
+          { "name": "Sel" },
+          { "name": "Huile" },
+          { "name": "Vinaigre" },
+          { "name": "Coulis de tomate" }
+        ]
+      },
+      {
+        "name": "Petit-déjeuner",
+        "icon": "free_breakfast",
+        "items": [
+          { "name": "Café" },
+          { "name": "Thé" },
+          { "name": "Biscuits" },
+          { "name": "Céréales" },
+          { "name": "Confiture" }
+        ]
+      },
+      {
+        "name": "Boissons",
+        "icon": "local_drink",
+        "items": [
+          { "name": "Eau" },
+          { "name": "Jus de fruits" },
+          { "name": "Boissons gazeuses" },
+          { "name": "Bière" }
+        ]
+      },
+      {
+        "name": "Surgelés",
+        "icon": "ac_unit",
+        "items": [
+          { "name": "Légumes surgelés" },
+          { "name": "Pizza surgelée" },
+          { "name": "Glace" }
+        ]
+      },
+      {
+        "name": "Maison et nettoyage",
+        "icon": "cleaning_services",
+        "items": [
+          { "name": "Liquide vaisselle" },
+          { "name": "Lessive" },
+          { "name": "Nettoyant pour sols" },
+          { "name": "Éponges" },
+          { "name": "Sacs-poubelle" },
+          { "name": "Essuie-tout" },
+          { "name": "Papier toilette" }
+        ]
+      },
+      {
+        "name": "Hygiène personnelle",
+        "icon": "soap",
+        "items": [
+          { "name": "Shampoing" },
+          { "name": "Gel douche" },
+          { "name": "Dentifrice" },
+          { "name": "Déodorant" },
+          { "name": "Savon" }
+        ]
+      }
+    ]
+  }
+]
