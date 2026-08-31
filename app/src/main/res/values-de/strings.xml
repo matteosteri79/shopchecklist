@@ -32,7 +32,7 @@
     <string name="info">Informationen</string>
     <string name="info_app">App-Informationen</string>
     <string name="version_label">Version: %1$s</string>
-    <string name="app_description">Die App hilft dir, deinen Einkauf zu organisieren und nichts zu vergessen.\nViel Spaß beim Einkaufen!</string>
+    <string name="app_description">WebApp entwickelt, um deinen nächsten Wettkampf vorzubereiten und nichts zu vergessen.\nViel Glück und viel Erfolg beim Rennen!</string>
     <string name="contact_support">Kontaktiere uns für Support oder Feedback:</string>
     <string name="write_us">Schreib uns</string>
     <string name="language">Sprache</string>
@@ -45,4 +45,10 @@
     <string name="german">Deutsch</string>
     <string name="theme">Thema</string>
     <string name="choose_theme">Thema auswählen</string>
+    <string name="donate_coffee">Spendiere mir einen Kaffee</string>
+    <string name="donate_coffee_title">Spendiere mir einen Kaffee</string>
+    <string name="donate_coffee_message">Gefällt dir Shop Checklist? Wenn du die App nützlich findest, kannst du ihre Entwicklung mit einem kleinen Beitrag unterstützen.\n\nVielen Dank für deine Unterstützung!</string>
+    <string name="donate_coffee_button">Kaffee spendieren</string>
+    <string name="donate_banner_title">Gefällt dir Shop Checklist?</string>
+    <string name="donate_banner_message">Unterstütze die Entwicklung der App</string>
 </resources>
