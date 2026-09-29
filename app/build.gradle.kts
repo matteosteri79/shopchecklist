@@ -12,7 +12,7 @@ android {
         applicationId = "com.matteosteri.shopchecklist"
         minSdk = 24
         targetSdk = 36
-        versionCode = 21
+        versionCode = 22
         versionName = "1.4.5"
 
         testInstrumentationRunner= "androidx.test.runner.AndroidJUnitRunner"
